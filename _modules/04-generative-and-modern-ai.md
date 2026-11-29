@@ -12,4 +12,4 @@ L10
 
 L11
 : **Modern AI Systems**: RLHF, prompt engineering, ReAct, chain-of-thought reasoning.
-  : Slides TBA
+  : [Slides]({{ site.baseurl }}/resources/lec11/L011-RLHF%20and%20Prompting.html){:target="_blank" rel="noopener noreferrer"}
